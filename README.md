@@ -32,3 +32,14 @@ pelanggan dan pengelolaan operasional warung.
 - FEEDBACK: Tahap evaluasi
 - RESOLVED: Pekerjaan diselesaikan
 - CLOSED: Pekerjaan telah diverifikasi
+
+## Panduan Mengakses Proyek
+1. Buka repository GitHub.
+2. Clone repository menggunakan Git.
+3. Buka folder repository melalui VS Code.
+4. Baca dokumentasi pada README.md.
+
+## Status Implementasi
+Source code website belum diunggah ke repository.
+Panduan menjalankan website akan dilengkapi
+setelah source code tersedia.
