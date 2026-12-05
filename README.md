@@ -43,3 +43,8 @@ pelanggan dan pengelolaan operasional warung.
 Source code website belum diunggah ke repository.
 Panduan menjalankan website akan dilengkapi
 setelah source code tersedia.
+
+## Evaluasi Proyek
+Pengelolaan repository, issue, label, commit,
+dan push telah berhasil dilakukan melalui GitHub
+dan Visual Studio Code.
